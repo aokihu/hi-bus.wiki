@@ -1,5 +1,3 @@
-# Hi-Bus event bus module
-
 Hi-Bus is a new event bus module for *Typescript*, it is used *decorate* to **publish** and **subscribe** event. 
 
 ## Install
